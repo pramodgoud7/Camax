@@ -1,0 +1,8 @@
+{
+  "name": "CAMAX - Photographer Marketplace",
+  "description": "A two-sided marketplace connecting professional photographers with clients for seamless discovery and booking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

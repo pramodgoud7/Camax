@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+camax.db
+camax.db-journal
+.git
+.gitignore
+README.md

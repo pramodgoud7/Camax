@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deep-navy: #1E1F27;
+  --color-vibrant-teal: #00BFA6;
+  --color-light-gray: #F5F5F5;
+  --color-medium-blue: #2D6A8F;
+  --color-error-red: #E53935;
+
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-open-sans: "Open Sans", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-light-gray text-deep-navy font-open-sans;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-montserrat font-bold;
+  }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap');
+
+/* Mobile App Feel */
+.mobile-container {
+  @apply max-w-md mx-auto min-h-screen bg-white shadow-xl relative overflow-hidden flex flex-col;
+}
+
+.bottom-nav {
+  @apply fixed bottom-0 left-0 right-0 max-w-md mx-auto bg-white border-t border-gray-200 flex justify-around items-center py-3 px-2 z-50;
+}
+
+.btn-primary {
+  @apply bg-vibrant-teal text-white py-3 px-6 rounded-lg font-semibold text-center transition-all active:scale-95 disabled:opacity-50;
+}
+
+.btn-secondary {
+  @apply border-2 border-vibrant-teal text-vibrant-teal py-3 px-6 rounded-lg font-semibold text-center transition-all active:scale-95;
+}
+
+.card {
+  @apply bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden;
+}
+
+.input-field {
+  @apply w-full bg-gray-50 border border-gray-200 rounded-lg py-3 px-4 focus:outline-none focus:border-vibrant-teal transition-colors;
+}
